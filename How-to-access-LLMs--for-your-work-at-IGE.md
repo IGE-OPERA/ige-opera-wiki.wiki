@@ -2,7 +2,7 @@ Group members can find below some information on how to access LLMs for accelera
 
 The information below may become obsolete soon as LLM services are evolving very fast.  Do not hesitate to report any change. 
 
-We also raised your attention on the environmental impact of using LLMs for writing code, here is an entry point for learning more about these questions : https://treyhunner.com/2026/02/on-the-enviromental-impact-of-llms-for-coding/ 
+We also would like to raise your attention on the environmental impact of using LLMs for writing code, here is an entry point for learning more about these questions : https://treyhunner.com/2026/02/on-the-enviromental-impact-of-llms-for-coding/ 
 
 
  ## Chatbots 
