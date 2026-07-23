@@ -35,7 +35,7 @@ Group members interested to test this solution should create an account on corte
 
 Once registered, you will need to create an API key [here](https://cortecs.ai/userArea/console?tab=credentials) and connect cortecs to your preferred coding tool following these [instructions](https://docs.cortecs.ai/integration-examples/coding). 
 
-The list of available models can be find [here](https://cortecs.ai/serverlessModels). 
+The list of available models can be found [here](https://cortecs.ai/serverlessModels). 
 
 Be mindful that this is a shared resource, which means that we can run out of credit fairly easily. A good compromise is to use the most powerful models for large planning tasks only, and use intermediate complexity models for actual implementing the plans. 
 
