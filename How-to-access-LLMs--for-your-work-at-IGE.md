@@ -7,7 +7,7 @@ We also raised your attention on the environmental impact of using LLMs for writ
 
  ## Chatbots 
 
-that can be used in replacement for chatgpt.com
+... that can be used in replacement for chatgpt.com
  
   - Alan :  https://alan.univ-grenoble-alpes.fr/
   - Emmy (available to CNRS agents) https://emmy.cnrs.fr
@@ -15,7 +15,7 @@ that can be used in replacement for chatgpt.com
 
 ## LLM provider with programmatic API  
 
-that can be used for coding and for agentic AI
+... that can be used for coding and for agentic AI
 
 - Cortecs (available through our paid plan, see below) https://cortecs.ai
 
