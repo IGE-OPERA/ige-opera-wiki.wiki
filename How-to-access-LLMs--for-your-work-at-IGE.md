@@ -13,7 +13,7 @@ We also raised your attention on the environmental impact of using LLMs for writ
 
 ## LLM provider with programmatic API  that can be used for coding and for agentic AI
 
-- Cortecs https://cortecs.ai
+- Cortecs (available through our paid plan, see below) https://cortecs.ai
 
 - iLaaS (available upon request, after screening) https://www.ilaas.fr
 
