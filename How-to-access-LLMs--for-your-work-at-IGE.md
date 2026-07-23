@@ -25,7 +25,7 @@ We also would like to raise your attention on the environmental impact of using 
 
 - Mistral Studio (available to CNRS agents) : https://console.mistral.ai/
 
-Each of the above provider allows you to access LLMs through a service accessible with a API key following OpenAI API protocol. 
+Each of the above providers allows you to access LLMs through a service accessible with a API key following OpenAI API protocol. 
 
 ## How to use our paid plan with Cortecs. 
 
