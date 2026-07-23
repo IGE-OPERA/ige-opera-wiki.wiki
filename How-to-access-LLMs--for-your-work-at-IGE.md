@@ -5,13 +5,17 @@ The information below may become obsolete soon as LLM services are evolving very
 We also raised your attention on the environmental impact of using LLMs for writing code, here is an entry point for learning more about these questions : https://treyhunner.com/2026/02/on-the-enviromental-impact-of-llms-for-coding/ 
 
 
- ## Chatbots that can be used in replacement for chatgpt.com
+ ## Chatbots 
+
+that can be used in replacement for chatgpt.com
  
   - Alan :  https://alan.univ-grenoble-alpes.fr/
   - Emmy (available to CNRS agents) https://emmy.cnrs.fr
 
 
-## LLM provider with programmatic API  that can be used for coding and for agentic AI
+## LLM provider with programmatic API  
+
+that can be used for coding and for agentic AI
 
 - Cortecs (available through our paid plan, see below) https://cortecs.ai
 
@@ -23,7 +27,7 @@ We also raised your attention on the environmental impact of using LLMs for writ
 
 Each of the above provider allows you to access LLMs through a service accessible with a API key following OpenAI API protocol. 
 
-## How to use our paid plan with cortecs.ai. 
+## How to use our paid plan with Cortecs. 
 
 Cortecs is an LLM router and provider that complies with the GDPR regulation, allows users to opt for cloud instances that are run in Europe and do not share your data for training. 
 
