@@ -40,3 +40,68 @@ The list of available models can be found [here](https://cortecs.ai/serverlessMo
 Be mindful that this is a shared resource, which means that we can run out of credit fairly easily. A good compromise is to use the most powerful models for large planning tasks only, and use intermediate complexity models for actual implementing the plans. 
 
 We will learn good practices as we go. Good Luck ! 
+
+## How to configure Albert and Alan as custom [`opencode`](https://opencode.ai/docs/fr) providers
+
+Albert and Alan can be added as custom [`opencode`](https://opencode.ai/docs/fr) providers using the following `opencode.jsonc` configuration file (working as of 2026-07-24, might be subject to changes, in particular for the provided models):
+```
+{
+  "plugin": ["oh-my-openagent@latest"],
+  "$schema": "https://opencode.ai/config.json",
+  "disabled_providers": [],
+  "provider": {
+    "albert": {
+      "name": "Albert",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://albert.api.etalab.gouv.fr/v1"
+      },
+      "models": {
+        "openai/gpt-oss-120b": {
+          "name": "GPT-OSS 120B (large)"
+        },
+        "mistralai/Mistral-Small-3.2-24B-Instruct-2506": {
+          "name": "Mistral Small 3.2 24B (medium)"
+        },
+        "mistralai/Ministral-3-8B-Instruct-2512": {
+          "name": "Ministral 3 8B (small)"
+        },
+        "Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+          "name": "Qwen3 Coder 30B (code)"
+        }
+      }
+    },
+    "alan": {
+      "name": "Alan",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://alan.univ-grenoble-alpes.fr/api/v1"
+      },
+      "models": {
+        "ILAAS/.mistral-medium-latest": {
+          "name": "Mistral Medium 3.5 128B (large)"
+        },
+        "ILAAS/.gpt-oss-120b": {
+          "name": "GPT-OSS 120B (large)"
+        },
+        "ILAAS/.mistral-small-4-119b": {
+          "name": "Mistral Small 4 119b (large)"
+        },
+        "ILAAS/.qwen-3.6-35b-instruct": {
+          "name": "Qwen 3.6 35b instruct (medium)"
+        },
+        "ILAAS/.gemma-4-31b": {
+          "name": "Gemma 4 31b (medium)"
+        },
+        "ILAAS/.mistral-small-3.2-24b": {
+          "name": "Mistral Small 3.2 24b (medium)"
+        },
+        "ILAAS/.llama-3.1-8b": {
+          "name": "Llama 3.1 8b (small)"
+        },
+      }
+    }
+  }
+}
+```
+You will then need to provide your API key when connecting to the provider via `opencode`.
