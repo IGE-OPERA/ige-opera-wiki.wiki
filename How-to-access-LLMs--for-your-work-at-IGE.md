@@ -105,3 +105,5 @@ Albert and Alan can be added as custom [`opencode`](https://opencode.ai/docs/fr)
 }
 ```
 You will then need to provide your API key when connecting to the provider via `opencode`.
+
+Note that the available LLM from Albert and Alan are not on par (to say the least) with SOTA LLM from OpenAI or Anthropic (for example), and that long / deep reasoning tasks should not be expected to give very helpful results.
