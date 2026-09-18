@@ -1,115 +1,78 @@
-These checklists help us ensure our work is reproducible. We have separate checklists for [code products](https://github.com/IGE-OPERA/ige-opera-wiki/wiki/Rep(R)oHack#code-product) and [scientific papers](https://github.com/IGE-OPERA/ige-opera-wiki/wiki/Rep(R)oHack#scientific-paper).
+These checklists help us ensure our work is reproducible. We have separate checklists for code products and scientific papers.
+
+The scientific paper checklist is now organized into criteria groups (G1–G7)
+and used in a structured review process, operated in the
+[opera-reprohack repository](https://github.com/IGE-OPERA/opera-reprohack)
+(private, for group members). This page is a summary. The detailed, maintained
+version of the criteria lives in `criteria.md`; the process in the `README`;
+the roles in `ROLES.md` (all in the repo above).
 
 ## Code product
 
+To be developed.
 
 ## Scientific paper
 
-This checklist helps ensure your paper includes all code, data, and other information a reader would need to check your work and reproduce your results.
+This checklist helps ensure your paper includes all code, data, and other
+information a reader would need to check your work and reproduce your results.
 
-### Paper text
+### Criteria groups
 
-- [ ] Includes a data availbility statement with DOI(s)
-- [ ] Includes a code availbility statement with DOI(s)
-  - [ ] [level 2] Includes link to specific version of code repo (commit hash / release / tag) (for ease of use)
-- [ ] Paper is archived in HAL / other
-  - [ ] [level 2] Paper is published open-access in non-open-access journal
-  - [ ] [level 2] Paper is published in an open-access journal (all papers free for readers)
-  - [ ] [level 3] Paper is published in an an open-access diamond journal (all papers free for authors + readers)
+The criteria are organized into seven groups. A group is a set of criteria —
+not a group of people. For each assessment round, a review team of 2–3
+assessors is assigned to each applicable group.
 
-### Paper data
+| Group | Scope | Assessed when |
+|---|---|---|
+| G1 | Paper text, availability & licensing (availability statements with DOIs, archiving, open access, code license, Software Heritage) | always |
+| G2 | Analysis, figures & tables (data behind figures/tables, analysis code, workflows, environments) | always |
+| G3 | Preprocessing & derived data (intermediate data products, preprocessing code) | preprocessing / intermediate data are produced |
+| G4 | Observational & other external data (observations, third-party data, documentation, formats) | observational / external data are used |
+| G5 | Simulation data: inputs & outputs (forcings, initial/boundary conditions, output data, documentation) | simulations are run |
+| G6 | Model code & experiment setup (model source, patches, compilation, run configurations) | simulations are run |
+| G7 | Machine learning components (training/inference code, training data, weights, hyperparameters, seeds, model card) | machine learning is used |
 
-#### Data for figures / tables
+The full item lists live in the repo (`criteria.md`). The earlier inline
+checklist was removed from this page — it is preserved in the page history.
 
-- [ ] DOI for zenodo record with data needed for all figures / tables
-- [ ] README / description
-  - [ ] Listing authors / paper reference
-  - [ ] Describing variables + their units
-  - [ ] Describing how data were produced
-  - [ ] [level 2] Changelog (if relevant)
-- [ ] [level 2] Follow CF conventions
+### Levels
 
-#### Simulation output data
+Each criterion has an intrinsic level — a property of the criterion:
 
-- [ ] DOI for zenodo record or public data warehouse (e.g. Copernicus)
-- [ ] Citation for data paper (if applicable)
-- [ ] [level 2] Scripts used to download / access data from data warehouse
-- Data:
-  - [ ] Are stored in standard standard file format (e.g. netCDF)
-  - [ ] Are documented (e.g. README file)
-    - [ ] Date, time, location
-    - [ ] Description of variables + their units
-    - [ ] Description of simulation configuration, parameters, etc.
-    - [ ] Description of thermodynamical/dynamical constants (g, cp, reference pressure/enthalpy etc)
-    - [ ] Description of thermodynamical formulations (anelastic, Boussinesq, EOS etc)
-    - [ ] Simulation grid (if needed)
-  - [ ] [level 2] Follow CF conventions
+| Level | Name | Meaning |
+|---|---|---|
+| L1 | Baseline reproducibility | Minimum to locate and check the work: DOIs, availability statements, READMEs, standard formats, scripts. |
+| L2 | Reusability & rigor | Easy to reuse and verify: version pinning, access scripts, conventions, single-step automation, licensing, archiving. |
+| L3 | Full replicability | Re-run without expert knowledge: containers, end-to-end automation, diamond open access. |
 
-#### Simulation input data
+Levels describe criteria; priorities describe recommendations:
+P1 before submission · P2 before publication · P3 future work
+(default mapping L1→P1, L2→P2, L3→P3, overridable per item).
 
-- Forcings / initial conditions / boundary conditions
-  - [ ] DOI or version of warehoused data
-  - [ ] README / description
-  - [ ] [level 2] Scripts used to download / access data from data warehouse
-- Other input data
-  - [ ] DOI or version of warehoused data
-  - [ ] README / description
-  - [ ] [level 2] Scripts used to download / access data from data warehouse
+### Statuses and outcomes
 
-#### Observations / other data
+Each item gets a status: `met` / `partial` / `missing` / `planned` / `N/A` /
+`fixed` (`fixed` = was unmet in a previous round, now met).
 
-- [ ] DOI for zenodo record or public data warehouse (e.g. Copernicus)
-- [ ] Citation for data paper (if applicable)
-- Data:
-  - [ ] Are stored in standard standard file format (netCDF, csv, etc.)
-  - [ ] Are documented (e.g. README file)
-    - [ ] Date, time, location
-    - [ ] Description of variables + their units
-    - [ ] Description of sampling methods / instruments / etc.
-  - [ ] [level 2] Follow CF conventions
+The assessment is formative: each round produces recommendations for the
+authors — one per unmet item, with a priority — never a pass/fail verdict.
+The decision to submit stays with the authors.
 
-### Paper code
+### The review process
 
-All:
-- [ ] [level 2] Languages are free and open (e.g. not MATLAB)
-- [ ] [level 2] Code has a LICENSE accepted by journal
-- [ ] [level 2] Code is archived in Software Heritage
+Human-operated through GitHub issues, during group meetings:
 
-#### Code for figures / tables
+1. **Round setup** — a coordinator creates a tracker issue + one issue per
+   applicable group (helper script); the manuscript is shared via a private
+   link (PDFs never committed to the repository).
+2. **Self-assessment** — authors pre-fill each item with a status and evidence,
+   honestly, before the meeting.
+3. **Meeting, 40 minutes per paper** — pitch (5 min) → parallel team review
+   (20 min) → report-back (10 min) → synthesis with the authors (5 min).
+4. **Round report** — the coordinator compiles the recommendations into the
+   paper's round file and commits it.
+5. **Iteration** — authors improve their material; at the next meeting a delta
+   round re-checks unmet items plus a small regression spot-check.
 
-- DOI of record with:
-  - README explaining how to produce results / figures
-  - Analysis scripts
-  - Single automated script that produces all results / figures (workflow)
-  - [level 2?] Description of analysis environment
-    - [level 3] Environment / container / etc. for running analysis scripts
-- [level 2] Link to specific version of code repro (commit hash / release / tag) with analysis scripts (for ease of use)
-
-#### Model code
-
-- [ ] DOI of zenodo record / official repository of model source code
-- [ ] DOI for patch(es) specific to this paper
-- [ ] [level 2] Link to specific version of code repro (commit hash / release / tag) for model source / patches (for ease of use)
-- [ ] [level 2] Compilation instructions for building model from source
-- [ ] [level 3] Environment / container / etc. for compiling
-
-#### Simulation configurations
-
-- DOI of record with:
-  - README explaining how to run
-  - NAMELIST files etc.
-  - Scripts to launch all simulations
-    - [level 3] Single automated script that runs all simulations (workflow)
-  - Description of simulation environment
-    - [level 3] Environment / container / etc. with compiled model for running simulations
-- [level 2] Link to specific version of code repro (commit hash / release / tag) with simulation scripts / configurations (for ease of use)
-
-#### Preprocessing code
-
-- DOI of record with:
-  - README explaining preprocessing steps
-  - Preprocessing scripts
-    - [level 2] Single automated script that runs all preprocessing (workflow)
-  - [level 2?] Description of preprocessing environment
-    - [level 3] Environment / container / etc. for running preprocessing scripts
-- [level 2] Link to specific version of code repro (commit hash / release / tag) with preprocessing scripts (for ease of use)
+Roles (coordinator, authors, assessors, reporter) are detailed in `ROLES.md`
+in the repository.
