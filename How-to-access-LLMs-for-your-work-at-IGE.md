@@ -4,6 +4,8 @@ The information below may become obsolete soon as LLM services are evolving very
 
 We also would like to raise your attention on the environmental impact of using LLMs for writing code, here is an entry point for learning more about these questions : https://treyhunner.com/2026/02/on-the-enviromental-impact-of-llms-for-coding/ 
 
+We have also set up a simple way to estimate the footprint of our own usage of LLMs, see the section [Monitoring the footprint of our LLM usage](#monitoring-the-footprint-of-our-llm-usage) at the end of this page.
+
 
  ## Chatbots 
 
@@ -107,3 +109,28 @@ Albert and Alan can be added as custom [`opencode`](https://opencode.ai/docs/fr)
 You will then need to provide your API key when connecting to the provider via `opencode`.
 
 Note that the available LLM from Albert and Alan are not on par (to say the least) with SOTA LLM from OpenAI or Anthropic (for example), and that long / deep reasoning tasks should not be expected to give very helpful results.
+
+## Monitoring the footprint of our LLM usage
+
+We can now estimate the environmental footprint of the LLM requests we make
+through OpenCode. A small tool developed in the group does this by reading the
+usage data that OpenCode stores locally and computing the estimates with the
+open-source EcoLogits library (by the CodeCarbon non-profit):
+
+- repository with the scripts and documentation:
+  https://github.com/lesommer/opencode-footprint-monitor
+- guide for group members: `docs/opera-guide.md` in the repository
+
+Each member can run it on their own machine; the results are aggregate numbers
+per month (energy, greenhouse gas emissions, water). Members who wish to can
+share a monthly snapshot so that the group keeps a collective estimate of the
+footprint of its AI-assisted work. Participation is voluntary.
+
+The estimates come with methodological caveats (generic datacenter
+assumptions, model architectures partly unpublished); they are meant as
+orders of magnitude to raise awareness and follow trends, not as precise
+accounting. The assumptions are documented in `docs/methodology.md`.
+
+For reference, six months of intensive OpenCode use (April–September 2026,
+one member, ~22,000 requests) were estimated at about 32 kWh of energy and
+3.5 kgCO2eq of greenhouse gas emissions.
