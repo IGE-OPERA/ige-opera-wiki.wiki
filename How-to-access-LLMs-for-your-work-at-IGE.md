@@ -132,5 +132,5 @@ orders of magnitude to raise awareness and follow trends, not as precise
 accounting. The assumptions are documented in `docs/methodology.md`.
 
 For reference, six months of intensive OpenCode use (April–September 2026,
-one member, ~22,000 requests) were estimated at about 32 kWh of energy and
-3.5 kgCO2eq of greenhouse gas emissions.
+one member, ~22,000 requests) were estimated at about 32 kWh of energy,
+3.5 kgCO2eq of greenhouse gas emissions and 122 L of water.
