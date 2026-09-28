@@ -135,4 +135,4 @@ For reference, six months of intensive OpenCode use (April–September 2026,
 one member, ~22,000 requests) were estimated at about 32 kWh of energy,
 3.5 kgCO2eq of greenhouse gas emissions and 122 L of water.
 
-To put this figure in perspective: using the emission factor published by GENCI for CPU computing (1.1 gCO2eq per core-hour, covering IT equipment together with power supply and cooling, see the [eDARI documentation, annexe 6.1.4](https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te#Calcul_des_.C3.A9missions_de_Gaz_.C3.A0_Effet_de_Serre)), 3.5 kgCO2eq corresponds to about 3,200 core-hours on Jean Zay — roughly 80 hours on a full 40-core node.
+To put this figure in perspective: using the emission factor published by GENCI for CPU computing (1.1 gCO2eq per core-hour, covering IT equipment together with power supply and cooling, see the [eDARI documentation, annexe 6.1.4](https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te#Calcul_des_.C3.A9missions_de_Gaz_.C3.A0_Effet_de_Serre)), 3.5 kgCO2eq corresponds to about 3,200 core-hours on Jean Zay, roughly 80 hours on a full 40-core node.
